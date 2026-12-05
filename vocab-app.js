@@ -383,7 +383,7 @@
         </div>
 
         <div class="vc-card">
-          ${w.img ? `<div class="vc-hero-img-wrap"><img class="vc-hero-img" src="${esc(w.img)}" alt="${esc(w.w)}" loading="eager" referrerpolicy="no-referrer" /></div>` : ""}
+          ${window.VocabVisuals ? window.VocabVisuals.renderHeroHtml(w) : ""}
 
           <div class="vc-body">
             <div class="vc-head-row">
@@ -428,6 +428,14 @@
           <div class="km-minimap">${buildMinimapHtml(w.range, w.id)}</div>
         </div>
       </div>`;
+
+    const heroImg = host.querySelector(".vc-hero-img");
+    if (heroImg) {
+      heroImg.onerror = () => {
+        const tpl = host.querySelector(".vc-svg-fallback-tpl");
+        if (tpl && tpl.content) heroImg.replaceWith(tpl.content.cloneNode(true));
+      };
+    }
 
     $("vcBackBtn").onclick = () => { openWord = null; render(); };
     $("vcPrevWord").onclick = () => { if (idx > 0) openWordById(list[idx - 1].id); };
