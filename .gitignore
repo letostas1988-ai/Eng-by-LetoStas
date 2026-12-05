@@ -1,0 +1,5 @@
+1audio/
+tools/master-1500.json
+*.log
+.DS_Store
+Thumbs.db

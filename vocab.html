@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Словарь — American English (до 5000 слов)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar vocab-standalone-bar">
+      <div class="topbar-left">
+        <a id="backToLessonLink" class="km-back-btn" href="index.html" title="Вернуться к уроку" aria-label="Вернуться к уроку">‹</a>
+        <div class="brand">
+          <a class="brand-badge brand-badge-btn" href="index.html">Junior</a>
+          <a class="brand-badge brand-badge-btn" href="index-middle.html">Middle</a>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button id="themeToggle" class="icon-btn-sm" type="button" title="Тёмная / светлая тема" style="font-size:1.2rem">🌙</button>
+      </div>
+    </header>
+
+    <section id="vocabView" class="vocab-view"></section>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="theme.js"></script>
+  <script src="vocab/index.js"></script>
+  <script src="vocab-icons.js"></script>
+  <script src="vocab-app.js"></script>
+</body>
+</html>

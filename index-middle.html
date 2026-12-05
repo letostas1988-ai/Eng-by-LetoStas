@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Present Simple — Middle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menuToggle" class="icon-btn" type="button" title="Показать / скрыть план урока" aria-label="План урока">☰</button>
+        <div class="brand">
+          <a class="brand-badge brand-badge-btn" href="index.html">Middle</a>
+          <div>
+            <h1>Present Simple</h1>
+            <p class="brand-sub">Расширенный курс</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <div class="progress-wrap" title="Общий прогресс урока">
+          <div class="progress-meta">
+            <span id="progressLabel">Этап 1 из 9</span>
+            <span id="starsCounter" class="stars-pill">⭐ 0 / 0</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill" style="width: 11%"></div>
+          </div>
+        </div>
+      </div>
+
+      <a id="vocabTabBtn" class="vocab-book-btn" href="vocab.html?from=index-middle.html" title="Словарь" aria-label="Словарь">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/>
+          <path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/>
+        </svg>
+      </a>
+
+      <div class="topbar-right">
+        <button id="themeToggle" class="icon-btn-sm" type="button" title="Тёмная / светлая тема" style="font-size:1.2rem">🌙</button>
+        <label class="teacher-switch" title="Показывает методические подсказки для учителя, ответы и устные задания">
+          <input type="checkbox" id="teacherModeToggle" />
+          <span class="switch-slider"></span>
+          <span class="switch-label">Учитель</span>
+        </label>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <!-- Sidebar Navigation -->
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-head">
+          <h2>План урока</h2>
+        </div>
+        <nav id="stageNav" class="stage-nav" aria-label="Этапы урока"></nav>
+        <div class="sidebar-footer">
+          <div class="legend-box">
+            <div class="legend-title">Цвета-подсказки:</div>
+            <div class="legend-row"><span class="dot dot-blue"></span> I, You, We, They</div>
+            <div class="legend-row"><span class="dot dot-amber"></span> He, She, It (+ s/es)</div>
+            <div class="legend-row"><span class="dot dot-rose"></span> don't / doesn't</div>
+          </div>
+          <button id="resetAllBtn" class="btn-ghost-sm" type="button">🗑 Сбросить весь прогресс</button>
+        </div>
+      </aside>
+
+      <!-- Main Stage Area -->
+      <main class="main-stage">
+        <div id="teacherPanel" class="teacher-panel hidden">
+          <div class="teacher-panel-head">
+            <span>👩‍🏫 Подсказка для учителя</span>
+            <span id="teacherTiming" class="timing-pill"></span>
+          </div>
+          <div id="teacherHintText" class="teacher-hint-body"></div>
+        </div>
+
+        <article id="stageContent" class="stage-card"></article>
+
+        <footer class="stage-footer">
+          <button id="prevStageBtn" class="btn btn-secondary" type="button">← Назад</button>
+          <div class="stage-footer-mid">
+            <span id="stageStatusHint" class="status-hint"></span>
+          </div>
+          <button id="nextStageBtn" class="btn btn-primary" type="button">Далее →</button>
+        </footer>
+      </main>
+    </div>
+
+    <section id="vocabView" class="vocab-view hidden"></section>
+  </div>
+
+  <!-- Круглая полупрозрачная кнопка-секундомер без цифр и надписей -->
+  <div id="floatingTimer" class="floating-timer" title="Засечь время упражнения">
+    <button type="button" id="ftMainBtn" class="ft-circle-btn" aria-label="Таймер упражнения">
+      <svg class="ft-watch-svg" viewBox="0 0 40 40" width="28" height="28" aria-hidden="true">
+        <rect x="16" y="3" width="8" height="3.2" rx="1.6" fill="currentColor"/>
+        <line x1="20" y1="6" x2="20" y2="9.5" stroke="currentColor" stroke-width="2.4"/>
+        <line x1="29.5" y1="9.5" x2="32.5" y2="6.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="20" cy="22" r="13.5" fill="rgba(255,255,255,0.16)" stroke="currentColor" stroke-width="2.6"/>
+        <line class="ft-hand" x1="20" y1="22" x2="20" y2="12.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="20" cy="22" r="2.2" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data-middle.js"></script>
+  <script src="engine.js"></script>
+  <script src="stages.js"></script>
+  <script src="blocks.js"></script>
+  <script src="timer-medal.js"></script>
+  <script src="podium.js"></script>
+  <script src="app.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>
