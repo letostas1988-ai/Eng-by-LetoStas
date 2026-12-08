@@ -10,7 +10,7 @@ window.VOCAB_CHUNKS[6] = [
     ["raise your voice","повышать голос"],
     ["lose your voice","потерять голос"],
     ["tone of voice","тон голоса"]
-  ], "vocab/img/voice.webp?v=4"],
+  ], "vocab/img/voice.webp?v=6"],
   [502, "Hang", "/hæŋ/", "verb", "To attach something from above so the bottom does not touch the floor, or to spend time relaxing.", "вешать; висеть; проводить время", [
     ["Let's hang this picture above the living room sofa.","Давай повесим эту картину над диваном в гостиной."],
     ["You can hang your wet coat on the hook by the door.","Ты можешь повесить мокрое пальто на крючок у двери."],
@@ -131,7 +131,7 @@ window.VOCAB_CHUNKS[6] = [
     ["tell a lie","соврать"],
     ["white lie","ложь во спасение"],
     ["lie awake","лежать без сна"]
-  ], "vocab/img/lie.webp"],
+  ], "vocab/img/lie.webp?v=6"],
   [513, "Forest", "/ˈfɔːrɪst/", "noun", "A large area of land covered with many trees and plants.", "лес", [
     ["We hiked along a narrow trail through the pine forest.","Мы шли по узкой тропе через сосновый лес."],
     ["Many wild animals live deep inside the northern forest.","Многие дикие животные живут глубоко в северном лесу."],
@@ -175,7 +175,7 @@ window.VOCAB_CHUNKS[6] = [
     ["fall in love","влюбиться"],
     ["fall apart","развалиться"],
     ["in the fall","осенью"]
-  ], "vocab/img/fall.webp"],
+  ], "vocab/img/fall.webp?v=6"],
   [517, "Gentlemen", "/ˈdʒɛntəlmən/", "noun", "Polite plural term used to address or refer to men.", "господа, джентльмены", [
     ["Ladies and gentlemen, please take your seats for the show.","Дамы и господа, пожалуйста, займите свои места перед началом шоу."],
     ["Two older gentlemen were playing chess in the park.","Двое пожилых джентльменов играли в шахматы в парке."],
@@ -197,7 +197,7 @@ window.VOCAB_CHUNKS[6] = [
     ["next month","в следующем месяце"],
     ["once a month","раз в месяц"],
     ["per month","в месяц"]
-  ], "vocab/img/month.webp"],
+  ], "vocab/img/month.webp?v=6"],
   [519, "Song", "/sɔːŋ/", "noun", "A short piece of music with words that you sing.", "песня", [
     ["Everyone sang along when their favorite song came on.","Все подпевали, когда заиграла их любимая песня."],
     ["He wrote a sweet song for his sister's wedding.","Он написал нежную песню к свадьбе своей сестры."],
@@ -219,7 +219,7 @@ window.VOCAB_CHUNKS[6] = [
     ["sweet tooth","любовь к сладкому"],
     ["sweet and sour","кисло-сладкий"],
     ["how sweet","как мило"]
-  ], "vocab/img/sweet.webp"],
+  ], "vocab/img/sweet.webp?v=6"],
   [521, "Table", "/ˈteɪbəl/", "noun", "A piece of furniture with a flat top and legs, or a grid of information.", "стол; таблица", [
     ["Please set the plates and forks on the dining table.","Пожалуйста, поставь тарелки и вилки на обеденный стол."],
     ["We booked a table by the window for seven o'clock.","Мы забронировали столик у окна на семь часов."],
@@ -351,7 +351,7 @@ window.VOCAB_CHUNKS[6] = [
     ["careful thought","тщательное обдумывание"],
     ["careful with","аккуратный с чем-то"],
     ["careful driver","аккуратный водитель"]
-  ], "vocab/img/careful.webp"],
+  ], "vocab/img/careful.webp?v=6"],
   [533, "Coffee", "/ˈkɔːfi/", "noun", "A popular hot or iced dark drink made from roasted beans.", "кофе", [
     ["I usually drink one cup of black coffee every morning.","Я обычно выпиваю одну чашку чёрного кофе каждое утро."],
     ["Let's meet for coffee at the corner café tomorrow.","Давай встретимся выпить кофе в угловом кафе завтра."],
@@ -384,7 +384,7 @@ window.VOCAB_CHUNKS[6] = [
     ["darling child","милый ребёнок"],
     ["media darling","любимец прессы"],
     ["yes, darling","да, дорогой / дорогая"]
-  ], "vocab/img/darling.webp"],
+  ], "vocab/img/darling.webp?v=6"],
   [536, "Box", "/bɑːks/", "noun", "A square or rectangular container, usually made of cardboard or wood.", "коробка, ящик", [
     ["Please put the old winter clothes in a cardboard box.","Пожалуйста, сложи старую зимнюю одежду в картонную коробку."],
     ["She brought a box of chocolates for the office team.","Она принесла коробку шоколадных конфет для команды в офисе."],
@@ -505,7 +505,7 @@ window.VOCAB_CHUNKS[6] = [
     ["night club","ночной клуб"],
     ["health club","фитнес-клуб"],
     ["join a club","вступить в клуб"]
-  ], "vocab/img/club.webp"],
+  ], "vocab/img/club.webp?v=6"],
   [547, "Wonderful", "/ˈwʌndərfəl/", "adjective", "Extremely good, pleasant, or enjoyable.", "замечательный, чудесный, прекрасный", [
     ["We had a wonderful time visiting our friends in Denver.","Мы чудесно провели время в гостях у друзей в Денвере."],
     ["That is wonderful news—congratulations on your promotion!","Это замечательная новость — поздравляю с повышением!"],
@@ -549,7 +549,7 @@ window.VOCAB_CHUNKS[6] = [
     ["strong coffee","крепкий кофе"],
     ["strong point","сильная сторона"],
     ["stay strong","держаться стойко"]
-  ], "vocab/img/strong.webp"],
+  ], "vocab/img/strong.webp?v=6"],
   [551, "Single", "/ˈsɪŋɡəl/", "adjective", "Only one; not married or not in a romantic relationship.", "единственный; одинокий, неженатый, незамужний", [
     ["I did not miss a single word of her presentation.","Я не пропустил ни одного слова из её презентации."],
     ["He booked a single room for two nights at the motel.","Он забронировал одноместный номер на две ночи в мотеле."],
@@ -615,7 +615,7 @@ window.VOCAB_CHUNKS[6] = [
     ["absolutely no","совершенно никакой"],
     ["absolutely sure","абсолютно уверен"],
     ["absolutely love","обожать, очень любить"]
-  ], "vocab/img/absolutely.webp?v=4"],
+  ], "vocab/img/absolutely.webp?v=6"],
   [557, "Explain", "/ɪkˈspleɪn/", "verb", "To make something clear and easy to understand by giving details.", "объяснять, пояснять", [
     ["Could you explain how this software feature works?","Не мог бы ты объяснить, как работает эта функция программы?"],
     ["The teacher took extra time to explain the grammar rule.","Учитель уделил дополнительное время, чтобы объяснить грамматическое правило."],
@@ -901,7 +901,7 @@ window.VOCAB_CHUNKS[6] = [
     ["come across","наткнуться, случайно встретить"],
     ["across the street","через дорогу"],
     ["get across","донести (мысль)"]
-  ], "vocab/img/across.webp"],
+  ], "vocab/img/across.webp?v=6"],
   [583, "Pass", "/pæs/", "verb", "To move past something, hand something to someone, or succeed in a test.", "проходить мимо; передавать; сдать (экзамен)", [
     ["Could you please pass the salt and pepper?","Не мог бы ты передать соль и перец?"],
     ["We pass that old brick library every morning on our walk.","Мы проходим мимо этой старой кирпичной библиотеки каждое утро на прогулке."],
@@ -1088,7 +1088,7 @@ window.VOCAB_CHUNKS[6] = [
     ["round table","круглый стол"],
     ["round trip","поездка туда и обратно"],
     ["next round","следующий раунд"]
-  ], "vocab/img/round.webp"],
+  ], "vocab/img/round.webp?v=6"],
   [600, "Officer", "/ˈɔːfɪsər/", "noun", "A member of the police or military, or a person holding authority in an organization.", "офицер, полицейский, должностное лицо", [
     ["A friendly police officer helped direct traffic after the game.","Дружелюбный полицейский помогал регулировать движение после игры."],
     ["She is the chief financial officer of a local tech company.","Она финансовый директор местной технологической компании."],
