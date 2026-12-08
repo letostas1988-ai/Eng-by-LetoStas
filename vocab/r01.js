@@ -461,7 +461,7 @@ window.VOCAB_CHUNKS[1] = [
     ["right away","немедленно"],
     ["all right","хорошо / в порядке"],
     ["on the right","справа"]
-  ], "vocab/img/right.webp"],
+  ], "vocab/img/right.webp?v=3"],
   [43, "Now", "/naʊ/", "adverb", "At the present time or moment.", "сейчас, теперь", [
     ["We need to leave now to catch the bus.","Нам нужно выходить сейчас, чтобы успеть на автобус."],
     ["I used to live in Ohio, but now I live in Oregon.","Раньше я жил в Огайо, а теперь живу в Орегоне."],
@@ -582,7 +582,7 @@ window.VOCAB_CHUNKS[1] = [
     ["if you want","если хочешь"],
     ["want to know","хотеть знать"],
     ["all I want","всё, чего я хочу"]
-  ], "vocab/img/want.webp"],
+  ], "vocab/img/want.webp?v=3"],
   [54, "When", "/wen/", "adverb", "At what time, or at the time that something happens.", "когда", [
     ["When does the new grocery store open?","Когда открывается новый продуктовый магазин?"],
     ["Text me when you get off the airplane.","Напиши мне, когда выйдешь из самолёта."],
@@ -670,7 +670,7 @@ window.VOCAB_CHUNKS[1] = [
     ["let go","отпустить"],
     ["let us go","пойдём"],
     ["let someone in","впустить кого-то"]
-  ], "vocab/img/let.webp"],
+  ], "vocab/img/let.webp?v=3"],
   [62, "Yes", "/jes/", "adverb", "Used to give an affirmative answer or agree with someone.", "да", [
     ["Yes, I would love another slice of apple pie.","Да, я бы с удовольствием съел ещё кусочек яблочного пирога."],
     ["She nodded and said yes to the job offer.","Она кивнула и согласилась на предложение о работе."],
@@ -802,7 +802,7 @@ window.VOCAB_CHUNKS[1] = [
     ["old man","пожилой мужчина / старик"],
     ["best man","шафер (на свадьбе)"],
     ["business man","деловой человек / бизнесмен"]
-  ], "vocab/img/man.webp"],
+  ], "vocab/img/man.webp?v=3"],
   [74, "People", "/ˈpiːpəl/", "noun", "Human beings in general, or a group of men, women, and children.", "люди, народ", [
     ["Many people visit the beach during July.","Многие люди приезжают на пляж в июле."],
     ["How many people did you invite to the barbecue?","Сколько человек ты пригласил на барбекю?"],
@@ -934,7 +934,7 @@ window.VOCAB_CHUNKS[1] = [
     ["on the way","по пути"],
     ["no way","ни за что / никак"],
     ["in a way","в некотором смысле"]
-  ], "vocab/img/way.webp"],
+  ], "vocab/img/way.webp?v=3"],
   [86, "Too", "/tuː/", "adverb", "Also, as well, or more than is needed or desired.", "тоже, также, слишком", [
     ["I am going to the library, and my friend is coming too.","Я иду в библиотеку, и мой друг тоже пойдёт."],
     ["This soup is too hot to eat right now.","Этот суп слишком горячий, чтобы есть его прямо сейчас."],
@@ -989,7 +989,7 @@ window.VOCAB_CHUNKS[1] = [
     ["first of all","прежде всего"],
     ["first time","первый раз"],
     ["in the first place","во-первых / изначально"]
-  ], "vocab/img/first.webp"],
+  ], "vocab/img/first.webp?v=3"],
   [91, "Never", "/ˈnevər/", "adverb", "At no time in the past or future; not ever.", "никогда", [
     ["I have never seen snow fall in May before.","Я никогда раньше не видел, чтобы снег шёл в мае."],
     ["Never leave candles burning when you leave home.","Никогда не оставляй горящие свечи, когда уходишь из дома."],

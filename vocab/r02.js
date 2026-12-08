@@ -76,7 +76,7 @@ window.VOCAB_CHUNKS[2] = [
     ["even if","даже если"],
     ["even more","ещё больше"],
     ["not even","даже не"]
-  ], "vocab/img/even.webp"],
+  ], "vocab/img/even.webp?v=3"],
   [108, "New", "/nuː/", "adjective", "Recently made, bought, or learned; not old or used before.", "новый", [
     ["We are moving into a new apartment next Friday.","В следующую пятницу мы переезжаем в новую квартиру."],
     ["Have you met the new neighbor across the hall?","Ты уже познакомился с новым соседом напротив?"],
@@ -131,7 +131,7 @@ window.VOCAB_CHUNKS[2] = [
     ["look after","присматривать за"],
     ["day after day","день за днём"],
     ["soon after","вскоре после"]
-  ], "vocab/img/after.webp"],
+  ], "vocab/img/after.webp?v=3"],
   [113, "Thing", "/θɪŋ/", "noun", "An object, idea, fact, or action that is not named specifically.", "вещь, дело, штука", [
     ["What is that strange thing on the kitchen counter?","Что это за странная штука на кухонном столе?"],
     ["The best thing about summer is the long evenings.","Самое лучшее в лете — это длинные вечера."],
@@ -285,7 +285,7 @@ window.VOCAB_CHUNKS[2] = [
     ["can't wait","не терпится"],
     ["wait a minute","подожди минутку"],
     ["long wait","долгое ожидание"]
-  ], "vocab/img/wait.webp"],
+  ], "vocab/img/wait.webp?v=3"],
   [127, "Stop", "/stɑːp/", "verb / noun", "To finish doing something or stop moving, or a place where buses pause.", "останавливаться, прекращать, остановка", [
     ["Please stop talking while the movie is playing.","Пожалуйста, перестань разговаривать, пока идёт фильм."],
     ["The driver had to stop suddenly at the red light.","Водителю пришлось резко остановиться на красный свет."],
@@ -406,7 +406,7 @@ window.VOCAB_CHUNKS[2] = [
     ["in the first place","в первую очередь"],
     ["out of place","не к месту"],
     ["a good place","хорошее место"]
-  ], "vocab/img/place.webp"],
+  ], "vocab/img/place.webp?v=3"],
   [138, "Always", "/ˈɔːlweɪz/", "adverb", "At all times; every time without exception.", "всегда", [
     ["She always drinks a glass of water right after waking up.","Она всегда выпивает стакан воды сразу после пробуждения."],
     ["You are always welcome to stay with us when you visit.","Тебе всегда рады у нас, когда ты приезжаешь."],
@@ -428,7 +428,7 @@ window.VOCAB_CHUNKS[2] = [
     ["keep going","продолжать идти"],
     ["keep quiet","сохранять тишину"],
     ["keep a promise","сдержать обещание"]
-  ], "vocab/img/keep.webp"],
+  ], "vocab/img/keep.webp?v=3"],
   [140, "World", "/wɜːrld/", "noun", "The earth and all the people and places on it.", "мир, свет", [
     ["She dreams of traveling around the world someday.","Она мечтает однажды объехать весь мир."],
     ["People from all over the world visit the Grand Canyon.","Люди со всего мира приезжают посмотреть Гранд-Каньон."],
@@ -659,7 +659,7 @@ window.VOCAB_CHUNKS[2] = [
     ["someone special","кто-то особенный"],
     ["someone new","кто-то новый"],
     ["ask someone","спросить кого-нибудь"]
-  ], "vocab/img/someone.webp"],
+  ], "vocab/img/someone.webp?v=3"],
   [161, "Fine", "/faɪn/", "adjective / noun", "Good enough, healthy, thin, or money paid as a penalty.", "хороший, прекрасный, штраф", [
     ["I am doing fine, thank you for asking.","У меня всё хорошо, спасибо, что спросил."],
     ["That restaurant is fine, though the music is a bit loud.","Тот ресторан неплохой, хотя музыка там немного громкая."],
@@ -692,7 +692,7 @@ window.VOCAB_CHUNKS[2] = [
     ["many thanks","большое спасибо"],
     ["no thanks","нет, спасибо"],
     ["thanks again","ещё раз спасибо"]
-  ], "vocab/img/thanks.webp"],
+  ], "vocab/img/thanks.webp?v=3"],
   [164, "Best", "/best/", "adjective / adverb", "Of the highest quality, or better than all others.", "лучший, лучше всего", [
     ["She is my best friend since elementary school.","Она моя лучшая подруга ещё с начальной школы."],
     ["Do your best on the exam and stay calm.","Сделай всё возможное на экзамене и сохраняй спокойствие."],
@@ -1077,7 +1077,7 @@ window.VOCAB_CHUNKS[2] = [
     ["youngest son","младший сын"],
     ["father and son","отец и сын"],
     ["only son","единственный сын"]
-  ], "vocab/img/son.webp"],
+  ], "vocab/img/son.webp?v=3"],
   [199, "Try", "/traɪ/", "verb / noun", "To make an effort to do something, or to test something.", "пытаться, пробовать, попытка", [
     ["Try this homemade lemonade, it is super refreshing.","Попробуй этот домашний лимонад, он отлично освежает."],
     ["I will try to finish the presentation before five.","Я постараюсь закончить презентацию до пяти."],
