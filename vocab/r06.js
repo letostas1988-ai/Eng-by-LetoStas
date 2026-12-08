@@ -10,7 +10,7 @@ window.VOCAB_CHUNKS[6] = [
     ["raise your voice","повышать голос"],
     ["lose your voice","потерять голос"],
     ["tone of voice","тон голоса"]
-  ], "vocab/img/voice.webp"],
+  ], "vocab/img/voice.webp?v=4"],
   [502, "Hang", "/hæŋ/", "verb", "To attach something from above so the bottom does not touch the floor, or to spend time relaxing.", "вешать; висеть; проводить время", [
     ["Let's hang this picture above the living room sofa.","Давай повесим эту картину над диваном в гостиной."],
     ["You can hang your wet coat on the hook by the door.","Ты можешь повесить мокрое пальто на крючок у двери."],
@@ -98,7 +98,7 @@ window.VOCAB_CHUNKS[6] = [
     ["in a group","в группе"],
     ["age group","возрастная группа"],
     ["support group","группа поддержки"]
-  ], "vocab/img/group.webp"],
+  ], "vocab/img/group.webp?v=4"],
   [510, "None", "/nʌn/", "pronoun", "Not any; not one person or thing.", "никто, ничто, ни один", [
     ["I checked all the drawers, but none of the pens worked.","Я проверил все ящики, но ни одна ручка не писала."],
     ["None of my friends wanted to see a horror movie.","Никто из моих друзей не захотел смотреть фильм ужасов."],
@@ -472,7 +472,7 @@ window.VOCAB_CHUNKS[6] = [
     ["room service","обслуживание в номерах"],
     ["public service","государственная или общественная услуга"],
     ["out of service","не работает, на ремонте"]
-  ], "vocab/img/service.webp"],
+  ], "vocab/img/service.webp?v=4"],
   [544, "Calm", "/kɑːm/", "adjective", "Peaceful and quiet, without anger, worry, or strong wind.", "спокойный; успокоиться", [
     ["Try to stay calm even when traffic is moving slowly.","Старайся сохранять спокойствие, даже когда движение медленное."],
     ["The lake was completely calm in the early morning.","Озеро было совершенно спокойным ранним утром."],
@@ -615,7 +615,7 @@ window.VOCAB_CHUNKS[6] = [
     ["absolutely no","совершенно никакой"],
     ["absolutely sure","абсолютно уверен"],
     ["absolutely love","обожать, очень любить"]
-  ], "vocab/img/absolutely.webp"],
+  ], "vocab/img/absolutely.webp?v=4"],
   [557, "Explain", "/ɪkˈspleɪn/", "verb", "To make something clear and easy to understand by giving details.", "объяснять, пояснять", [
     ["Could you explain how this software feature works?","Не мог бы ты объяснить, как работает эта функция программы?"],
     ["The teacher took extra time to explain the grammar rule.","Учитель уделил дополнительное время, чтобы объяснить грамматическое правило."],

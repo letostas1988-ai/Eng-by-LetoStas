@@ -280,6 +280,13 @@ def pick_best_candidate(item, used_urls):
     return None, 0.0
 
 
+def get_ahash(img):
+    g = img.convert("L").resize((12, 8))
+    px = list(g.tobytes())
+    avg = sum(px) / len(px)
+    return "".join("1" if x > avg else "0" for x in px)
+
+
 def save_cropped_webp(raw_bytes, dest_path):
     img = Image.open(io.BytesIO(raw_bytes))
     img = ImageOps.exif_transpose(img).convert("RGB")
@@ -397,7 +404,19 @@ def process_one(item, used_urls, lock):
         }
 
     try:
-        save_cropped_webp(raw, dest)
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
+        fitted = ImageOps.fit(im, (TARGET_W, TARGET_H), method=Image.Resampling.LANCZOS, centering=(0.5, 0.45))
+        ah = "ahash:" + get_ahash(fitted)
+        with lock:
+            if ah in used_urls:
+                snap_used = set(used_urls)
+                fitted = None
+            else:
+                used_urls.add(ah)
+        if fitted is None:
+            return {**item, "status": "needs_ai", "reason": "pixel duplicate collision", "local_path": None}
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        fitted.save(dest, format="WEBP", quality=82, method=6)
         kb = round(dest.stat().st_size / 1024, 1)
         print(f"[OK {score:4.1f}] #{item['rank']:02d} {item['word']:<8} -> {kb:4.1f} KB | {cand['title'][:58]}", flush=True)
         return {
@@ -438,6 +457,11 @@ def main():
                 mt = (it.get("matched_title") or "")[:55].strip().lower()
                 if len(mt) > 6 and "(cached)" not in mt:
                     used_urls.add("title:" + mt)
+        except Exception:
+            pass
+    for existing_webp in IMG_DIR.glob("*.webp"):
+        try:
+            used_urls.add("ahash:" + get_ahash(Image.open(existing_webp)))
         except Exception:
             pass
     lock = threading.Lock()

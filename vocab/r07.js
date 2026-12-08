@@ -329,7 +329,7 @@ window.VOCAB_CHUNKS[7] = [
     ["totally different","совершенно иной"],
     ["totally awesome","просто потрясающе"],
     ["totally worth it","определённо стоит того"]
-  ], "vocab/img/totally.webp"],
+  ], "vocab/img/totally.webp?v=4"],
   [631, "Birthday", "/ˈbɜːrθdeɪ/", "noun", "The day of the year on which someone was born.", "день рождения", [
     ["Happy birthday! Wishing you a wonderful year ahead.","С днём рождения! Желаю тебе прекрасного года впереди."],
     ["We are throwing a surprise birthday party for Maya.","Мы устраиваем вечеринку-сюрприз на день рождения Майи."],
@@ -769,7 +769,7 @@ window.VOCAB_CHUNKS[7] = [
     ["as often as possible","как можно чаще"],
     ["very often","очень часто"],
     ["every so often","время от времени"]
-  ], "vocab/img/often.webp"],
+  ], "vocab/img/often.webp?v=4"],
   [671, "North", "/nɔːrθ/", "noun", "The direction toward the top of a standard map, opposite south.", "север; северный; на север", [
     ["Canada lies directly north of the United States.","Канада расположена прямо к северу от Соединённых Штатов."],
     ["A cold wind blew down from the north all night.","Всю ночь с севера дул холодный ветер."],
@@ -901,7 +901,7 @@ window.VOCAB_CHUNKS[7] = [
     ["awkward situation","неловкая ситуация"],
     ["handle a situation","справиться с ситуацией"],
     ["current situation","текущее положение дел"]
-  ], "vocab/img/situation.webp"],
+  ], "vocab/img/situation.webp?v=4"],
   [683, "Green", "/ɡriːn/", "adjective", "Having the color of fresh grass or leaves, or good for the environment.", "зелёный; экологичный", [
     ["The traffic light finally turned green and the cars moved.","Светофор наконец загорелся зелёным, и машины тронулись."],
     ["She ordered a fresh green salad with avocado.","Она заказала свежий зелёный салат с авокадо."],

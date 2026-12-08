@@ -175,7 +175,7 @@ window.VOCAB_CHUNKS[4] = [
     ["most important","самое важное"],
     ["important role","важная роль"],
     ["very important","очень важный"]
-  ], "vocab/img/important.webp"],
+  ], "vocab/img/important.webp?v=4"],
   [317, "Everybody", "/ˈevribɑːdi/", "pronoun", "Every person; all people in a group or everywhere.", "все, каждый", [
     ["Everybody in the room clapped loudly when the speaker finished.","Все в комнате громко захлопали, когда выступающий закончил."],
     ["Is everybody ready to order dinner, or do you need more time?","Все готовы заказать ужин, или вам нужно еще немного времени?"],
@@ -230,7 +230,7 @@ window.VOCAB_CHUNKS[4] = [
     ["something to drink","что-нибудь попить"],
     ["drink coffee","пить кофе"],
     ["soft drink","безалкогольный напиток"]
-  ], "vocab/img/drink.webp"],
+  ], "vocab/img/drink.webp?v=4"],
   [322, "Far", "/fɑːr/", "adverb", "At or to a great distance in space, time, or degree.", "далеко", [
     ["How far is the nearest grocery store from your new apartment?","Как далеко находится ближайший продуктовый магазин от твоей новой квартиры?"],
     ["We walked so far along the beach that we could barely see the parking lot.","Мы прошли так далеко вдоль пляжа, что едва могли видеть парковку."],
@@ -813,7 +813,7 @@ window.VOCAB_CHUNKS[4] = [
     ["stand out","выделяться"],
     ["can't stand","терпеть не могу"],
     ["stand by","быть наготове / поддерживать"]
-  ], "vocab/img/stand.webp"],
+  ], "vocab/img/stand.webp?v=4"],
   [375, "Plan", "/plæn/", "noun", "An organized idea or method for achieving something in the future.", "план", [
     ["Do you have any exciting plans for the long holiday weekend?","У тебя есть какие-нибудь интересные планы на длинные праздничные выходные?"],
     ["Our original plan was to picnic outside, so let us pack a backup umbrella.","Наш первоначальный план был устроить пикник на улице, так что давай возьмем запасной зонт."],

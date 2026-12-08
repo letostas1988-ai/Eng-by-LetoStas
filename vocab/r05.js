@@ -318,7 +318,7 @@ window.VOCAB_CHUNKS[5] = [
     ["drive someone crazy","сводить кого-то с ума"],
     ["go for a drive","поехать покататься"],
     ["drive safely","ехать осторожно"]
-  ], "vocab/img/drive.webp"],
+  ], "vocab/img/drive.webp?v=4"],
   [430, "Sound", "/saʊnd/", "n", "something that you can hear, or to seem a certain way when heard", "звук; звучать", [
     ["Did you hear that strange sound coming from the attic?","Ты слышал тот странный звук, доносившийся с чердака?"],
     ["Your idea sounds great—let's start working on it today.","Твоя идея звучит отлично — давай начнём работать над ней сегодня."],
@@ -516,7 +516,7 @@ window.VOCAB_CHUNKS[5] = [
     ["fast asleep","крепко спящий"],
     ["fast lane","скоростная полоса"],
     ["how fast","как быстро"]
-  ], "vocab/img/fast.webp"],
+  ], "vocab/img/fast.webp?v=4"],
   [448, "Dinner", "/ˈdɪnər/", "n", "the main meal of the day, usually eaten in the evening", "ужин", [
     ["What would you like to cook for dinner tonight?","Что бы ты хотел приготовить сегодня на ужин?"],
     ["Let's go out for dinner to celebrate your promotion.","Давай пойдём поужинать в ресторан, чтобы отпраздновать твоё повышение."],
@@ -780,7 +780,7 @@ window.VOCAB_CHUNKS[5] = [
     ["act like","вести себя как"],
     ["act of kindness","добрый поступок"],
     ["caught in the act","пойман с поличным"]
-  ], "vocab/img/act.webp"],
+  ], "vocab/img/act.webp?v=4"],
   [472, "Poor", "/pʊr/", "adj", "having very little money, or of low quality; also deserving sympathy", "бедный, плохой, несчастный", [
     ["Many volunteers help poor families afford warm winter clothes.","Многие волонтёры помогают бедным семьям приобрести тёплую зимнюю одежду."],
     ["Oh, you poor thing—did you stand outside in the rain?","Ох, бедняжка — ты стоял на улице под дождём?"],
