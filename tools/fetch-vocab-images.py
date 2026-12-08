@@ -117,7 +117,7 @@ def search_unsplash(query, access_key):
         alt = " ".join(filter(None, [p.get("alt_description"), p.get("description")]))
         src = (p.get("urls") or {}).get("regular") or (p.get("urls") or {}).get("small")
         if src:
-            out.append({"title": alt or query, "desc": alt, "w": w, "h": h, "url": src, "source": "unsplash"})
+            out.append({"title": alt or query, "desc": alt, "w": w, "h": h, "url": src, "dedup_key": f"unsplash:{p.get('id')}", "source": "unsplash"})
     return out
 
 
@@ -143,6 +143,7 @@ def search_pixabay(query, api_key):
                 "h": h.get("imageHeight", 0),
                 "url": src,
                 "alt_url": alt_src,
+                "dedup_key": f"pixabay:{h.get('id')}",
                 "source": "pixabay",
             })
     return out
@@ -230,7 +231,9 @@ def pick_best_candidate(item, used_urls):
 
     for c in candidates:
         u = c["url"]
-        if u in used_urls:
+        dkey = c.get("dedup_key") or u
+        tkey = "title:" + (c.get("title") or "")[:55].strip().lower()
+        if u in used_urls or dkey in used_urls or (len(tkey) > 12 and tkey in used_urls):
             continue
         w, h = c["w"], c["h"]
         if w < 1000 or h < 550:
@@ -364,18 +367,22 @@ def process_one(item, used_urls, lock):
         }
 
     with lock:
-        if cand["url"] in used_urls:
+        dkey = cand.get("dedup_key") or cand["url"]
+        tkey = "title:" + (cand.get("title") or "")[:55].strip().lower()
+        if cand["url"] in used_urls or dkey in used_urls or (len(tkey) > 12 and tkey in used_urls):
             snap_used = set(used_urls)
             cand = None
         else:
-            used_urls.add(cand["url"])
+            used_urls.update([cand["url"], dkey, tkey])
 
     if not cand:
         cand, score = pick_best_candidate(item, snap_used)
         if not cand:
             return {**item, "status": "needs_ai", "reason": "duplicate collision", "local_path": None}
         with lock:
-            used_urls.add(cand["url"])
+            dkey = cand.get("dedup_key") or cand["url"]
+            tkey = "title:" + (cand.get("title") or "")[:55].strip().lower()
+            used_urls.update([cand["url"], dkey, tkey])
 
     raw = download_bytes(cand["url"])
     if not raw and cand.get("alt_url"):
@@ -417,12 +424,32 @@ def main():
     items = json.loads(batch_file.read_text(encoding="utf-8"))
     IMG_DIR.mkdir(parents=True, exist_ok=True)
 
+    used_file = REPORT_DIR / "used-media-ids.json"
     used_urls = set()
+    if used_file.exists():
+        try:
+            used_urls.update(json.loads(used_file.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    for rep in REPORT_DIR.glob("*-report.json"):
+        try:
+            rdata = json.loads(rep.read_text(encoding="utf-8"))
+            for it in rdata.get("items", []):
+                mt = (it.get("matched_title") or "")[:55].strip().lower()
+                if len(mt) > 6 and "(cached)" not in mt:
+                    used_urls.add("title:" + mt)
+        except Exception:
+            pass
     lock = threading.Lock()
 
     t0 = time.time()
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         results = list(pool.map(lambda it: process_one(it, used_urls, lock), items))
+
+    try:
+        used_file.write_text(json.dumps(sorted(used_urls), ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:
+        pass
 
     ok_count = sum(1 for r in results if r["status"] == "ok")
     ai_count = len(results) - ok_count

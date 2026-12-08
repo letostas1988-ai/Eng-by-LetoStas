@@ -9,3 +9,4 @@ __pycache__/
 *.pyc
 tools/batches/*.jpg
 tools/batches/*-report.json
+tools/batches/used-media-ids.json
