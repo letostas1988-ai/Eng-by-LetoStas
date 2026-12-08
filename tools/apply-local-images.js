@@ -40,7 +40,8 @@ for (const file of files) {
   for (const r of chunk) {
     const id = String(r[1]).toLowerCase();
     if (byId[id]) {
-      if (r[8] !== byId[id]) {
+      const existingBase = r[8] ? String(r[8]).split("?")[0] : "";
+      if (existingBase !== byId[id]) {
         r[8] = byId[id];
         changed = true;
       }
