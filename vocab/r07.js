@@ -87,7 +87,7 @@ window.VOCAB_CHUNKS[7] = [
     ["by mistake","по ошибке"],
     ["fix a mistake","исправить ошибку"],
     ["big mistake","большая ошибка"]
-  ], "vocab/img/mistake.webp"],
+  ], "vocab/img/mistake.webp?v=7"],
   [609, "Station", "/ˈsteɪʃən/", "noun", "A place where trains, buses, or subways stop, or a building for a public service like police or TV.", "станция, вокзал, участок", [
     ["The train leaves the main station at eight o'clock.","Поезд отправляется с главного вокзала в восемь часов."],
     ["I need to stop at a gas station before we hit the highway.","Мне нужно заехать на заправку, прежде чем мы выедем на шоссе."],
@@ -109,7 +109,7 @@ window.VOCAB_CHUNKS[7] = [
     ["eye contact","зрительный контакт"],
     ["lose contact","потерять связь"],
     ["contact information","контактная информация"]
-  ], "vocab/img/contact.webp"],
+  ], "vocab/img/contact.webp?v=7"],
   [611, "Kiss", "/kɪs/", "verb", "To touch someone or something with your lips as a sign of love, greeting, or affection.", "целовать(ся); поцелуй", [
     ["She leaned over to kiss her son goodnight.","Она наклонилась, чтобы поцеловать сына на ночь."],
     ["The bride and groom shared a sweet kiss at the wedding.","Жених и невеста нежно поцеловались на свадьбе."],
@@ -604,7 +604,7 @@ window.VOCAB_CHUNKS[7] = [
     ["as expected","как и ожидалось"],
     ["expect the best","надеяться на лучшее"],
     ["expecting a baby","ожидающая ребёнка (беременная)"]
-  ], "vocab/img/expect.webp"],
+  ], "vocab/img/expect.webp?v=7"],
   [656, "Sing", "/sɪŋ/", "verb", "To make musical sounds with your voice.", "петь", [
     ["She loves to sing along with the radio while driving.","Она обожает подпевать радио во время вождения."],
     ["Everyone gathered around to sing Happy Birthday.","Все собрались вокруг, чтобы спеть песню с днём рождения."],
@@ -681,7 +681,7 @@ window.VOCAB_CHUNKS[7] = [
     ["seriously hurt","серьёзно ранен / пострадал"],
     ["seriously consider","серьёзно обдумать"],
     ["all joking aside, seriously","кроме шуток, серьёзно"]
-  ], "vocab/img/seriously.webp"],
+  ], "vocab/img/seriously.webp?v=7"],
   [663, "Horse", "/hɔːrs/", "noun", "A large four-legged animal with hooves that people ride or use to pull loads.", "лошадь, конь", [
     ["She learned how to ride a horse at summer camp.","Она научилась ездить верхом на лошади в летнем лагере."],
     ["The wild horses ran swiftly across the open valley.","Дикие лошади стремительно бежали по открытой долине."],
