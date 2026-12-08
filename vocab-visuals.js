@@ -179,9 +179,11 @@
     const pos = (w.pos || "").toLowerCase();
     const isVerb = pos.includes("verb");
 
-    // Правило: для глаголов ВСЕГДА показываем наглядную SVG-сцену процесса!
-    // Для конкретных существительных, если есть проверенное фото в VOCAB_PHOTOS — показываем фото (с fallback на SVG).
-    const photoUrl = !isVerb && window.VOCAB_PHOTOS && window.VOCAB_PHOTOS[id];
+    // Приоритет 1: Локальная проверенная картинка сцены (из поля карточки r[8] / vocab/img/<id>.webp) — для ЛЮБОЙ части речи!
+    // Приоритет 2: Внешнее проверенное фото VOCAB_PHOTOS для конкретных существительных.
+    // Приоритет 3: Векторная SVG-сцена процесса (fallback).
+    const localImg = w.img || (window.VOCAB_LOCAL_IMAGES && window.VOCAB_LOCAL_IMAGES[id]);
+    const photoUrl = localImg || (!isVerb && window.VOCAB_PHOTOS && window.VOCAB_PHOTOS[id]);
     const sceneKey = WORD_TO_SCENE[id];
     const sc = (sceneKey && SCENES[sceneKey]) || fallbackScene(pos);
 

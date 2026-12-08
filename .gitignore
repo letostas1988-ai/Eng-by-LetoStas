@@ -3,3 +3,9 @@ tools/master-1500.json
 *.log
 .DS_Store
 Thumbs.db
+.env
+.env.*
+__pycache__/
+*.pyc
+tools/batches/*.jpg
+tools/batches/*-report.json
