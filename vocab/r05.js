@@ -428,7 +428,7 @@ window.VOCAB_CHUNKS[5] = [
     ["pick out","выбрать"],
     ["pick a fight","затеять драку"],
     ["take your pick","выбирай что угодно"]
-  ], "vocab/img/pick.webp"],
+  ], "vocab/img/pick.webp?v=5"],
   [440, "Learn", "/lɜːrn/", "v", "to gain knowledge or a new skill by studying or practicing", "учиться, узнавать", [
     ["It takes daily practice to learn a new language well.","Чтобы хорошо выучить новый язык, нужна ежедневная практика."],
     ["I was surprised to learn that he grew up in Boston.","Я с удивлением узнал, что он вырос в Бостоне."],
@@ -450,7 +450,7 @@ window.VOCAB_CHUNKS[5] = [
     ["news report","новостной репортаж"],
     ["write a report","написать отчёт"],
     ["report to","отчитываться перед; доложить"]
-  ], "vocab/img/report.webp"],
+  ], "vocab/img/report.webp?v=5"],
   [442, "General", "/ˈdʒɛnərəl/", "adj", "involving most people or things; not detailed; also a high military officer", "общий; генерал", [
     ["In general, people here are very friendly and helpful.","В целом люди здесь очень дружелюбные и отзывчивые."],
     ["He gave us a general idea of how the software works.","Он дал нам общее представление о том, как работает программа."],
@@ -802,7 +802,7 @@ window.VOCAB_CHUNKS[5] = [
     ["what on earth","что же, какого чёрта"],
     ["down to earth","приземлённый, практичный"],
     ["Earth Day","День Земли"]
-  ], "vocab/img/earth.webp"],
+  ], "vocab/img/earth.webp?v=5"],
   [474, "Win", "/wɪn/", "v", "to finish first in a game, race, or competition, or to get a prize", "побеждать, выигрывать; победа", [
     ["Our school basketball team worked hard to win the championship.","Наша школьная баскетбольная команда усердно трудилась, чтобы выиграть чемпионат."],
     ["You can't win every single argument, so pick your battles.","Невозможно выиграть каждый спор, поэтому выбирай, о чём спорить."],
@@ -857,7 +857,7 @@ window.VOCAB_CHUNKS[5] = [
     ["security camera","камера наблюдения"],
     ["airport security","служба безопасности аэропорта"],
     ["job security","стабильность работы"]
-  ], "vocab/img/security.webp"],
+  ], "vocab/img/security.webp?v=5"],
   [479, "Early", "/ˈɜːrli/", "adv", "before the usual or expected time; near the beginning", "рано; ранний", [
     ["I like to wake up early so I can enjoy a quiet breakfast.","Мне нравится вставать рано, чтобы спокойно позавтракать."],
     ["Our train arrived ten minutes early this morning.","Наш поезд прибыл на десять минут раньше этим утром."],
@@ -901,7 +901,7 @@ window.VOCAB_CHUNKS[5] = [
     ["glad to help","рад помочь"],
     ["be glad","быть рад"],
     ["glad to meet you","рад встрече"]
-  ], "vocab/img/glad.webp"],
+  ], "vocab/img/glad.webp?v=5"],
   [483, "Rather", "/ˈræðər/", "adv", "to a fair degree, or showing a preference for one thing over another", "довольно; скорее, лучше бы", [
     ["I would rather stay home tonight than go to a noisy club.","Я бы лучше остался сегодня дома, чем пошёл в шумный клуб."],
     ["The weather outside is rather chilly for late April.","Погода на улице довольно прохладная для конца апреля."],
@@ -945,7 +945,7 @@ window.VOCAB_CHUNKS[5] = [
     ["bad luck","невезение"],
     ["pure luck","чистое везение"],
     ["out of luck","не повезло"]
-  ], "vocab/img/luck.webp"],
+  ], "vocab/img/luck.webp?v=5"],
   [487, "Movie", "/ˈmuːvi/", "n", "a story recorded as moving pictures and shown in a theater or on a screen", "фильм, кино", [
     ["Do you want to watch a comedy movie on Friday night?","Хочешь посмотреть комедийный фильм в пятницу вечером?"],
     ["That action movie had amazing special effects and great music.","В том боевике были потрясающие спецэффекты и отличная музыка."],
@@ -978,7 +978,7 @@ window.VOCAB_CHUNKS[5] = [
     ["top ten","десятка лучших"],
     ["nine out of ten","девять из десяти"],
     ["ten o'clock","десять часов"]
-  ], "vocab/img/ten.webp"],
+  ], "vocab/img/ten.webp?v=5"],
   [490, "Age", "/eɪdʒ/", "n", "the number of years someone has lived or something has existed", "возраст, эпоха", [
     ["She started playing the piano at the age of five.","Она начала играть на пианино в возрасте пяти лет."],
     ["People of every age enjoyed the summer street festival.","Людям всех возрастов понравился летний уличный фестиваль."],
@@ -1088,7 +1088,7 @@ window.VOCAB_CHUNKS[5] = [
     ["start laughing","начать смеяться"],
     ["no laughing matter","не до смеха"],
     ["laughing out loud","громко смеясь"]
-  ], "vocab/img/laughing.webp"],
+  ], "vocab/img/laughing.webp?v=5"],
   [500, "Hospital", "/ˈhɑːspɪtəl/", "n", "a large medical building where sick or injured people receive care", "больница, госпиталь", [
     ["The ambulance took the injured cyclist straight to the hospital.","Скорая помощь отвезла пострадавшего велосипедиста прямо в больницу."],
     ["She works as a nurse at the children's hospital downtown.","Она работает медсестрой в детской больнице в центре города."],
