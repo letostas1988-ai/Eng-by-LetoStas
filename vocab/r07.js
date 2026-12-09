@@ -890,7 +890,7 @@ window.VOCAB_CHUNKS[7] = [
     ["spend money","тратить деньги"],
     ["spend the weekend","провести выходные"],
     ["well spent","проведённый с пользой"]
-  ], "vocab/img/spend.webp"],
+  ], "vocab/img/spend.webp?v=7"],
   [682, "Situation", "/ˌsɪtʃuˈeɪʃən/", "noun", "All the facts, conditions, and events affecting someone or something at a given time.", "ситуация, положение, обстановка", [
     ["Let's stay calm and figure out how to handle this situation.","Давай сохранять спокойствие и решим, как справиться с этой ситуацией."],
     ["She found herself in an awkward situation at the party.","Она оказалась в неловком положении на вечеринке."],
@@ -1099,5 +1099,5 @@ window.VOCAB_CHUNKS[7] = [
     ["step forward","шагнуть вперёд"],
     ["move forward","двигаться вперёд"],
     ["fast forward","перемотать вперёд"]
-  ], "vocab/img/forward.webp"]
+  ], "vocab/img/forward.webp?v=7"]
 ];

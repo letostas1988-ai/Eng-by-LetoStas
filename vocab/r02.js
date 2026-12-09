@@ -417,7 +417,7 @@ window.VOCAB_CHUNKS[2] = [
     ["almost always","почти всегда"],
     ["always on time","всегда вовремя"],
     ["for always","навсегда"]
-  ], "vocab/img/always.webp"],
+  ], "vocab/img/always.webp?v=8"],
   [139, "Keep", "/kiːp/", "verb", "To continue to have, hold, or stay in a certain state.", "держать, хранить, продолжать", [
     ["You can keep the extra umbrella in your backpack.","Можешь оставить запасной зонт у себя в рюкзаке."],
     ["Keep walking straight for two blocks, then turn left.","Продолжай идти прямо два квартала, затем поверни налево."],

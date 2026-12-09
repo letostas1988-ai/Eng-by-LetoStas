@@ -1,0 +1,1563 @@
+[
+  {
+    "rank": 901,
+    "id": "planet",
+    "word": "Planet",
+    "ru": "планета",
+    "ex1": "Earth is the third planet from the sun.",
+    "queries": [
+      "planet earth glowing sun space",
+      "solar system earth space stars"
+    ],
+    "must": [
+      "earth",
+      "planet",
+      "space"
+    ]
+  },
+  {
+    "rank": 902,
+    "id": "fit",
+    "word": "Fit",
+    "ru": "подходить (по размеру), годиться, быть в форме",
+    "ex1": "These shoes do not fit me anymore.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 903,
+    "id": "account",
+    "word": "Account",
+    "ru": "счёт, учётная запись, аккаунт",
+    "ex1": "I opened a new bank account last week.",
+    "queries": [
+      "customer banker handshake desk bank",
+      "person laptop online banking home"
+    ],
+    "must": [
+      "bank",
+      "laptop",
+      "office",
+      "desk"
+    ]
+  },
+  {
+    "rank": 904,
+    "id": "client",
+    "word": "Client",
+    "ru": "клиент, заказчик",
+    "ex1": "The lawyer met with her new client this morning.",
+    "queries": [
+      "female lawyer meeting client office",
+      "two business women talking office desk"
+    ],
+    "must": [
+      "office",
+      "meeting",
+      "woman",
+      "business"
+    ]
+  },
+  {
+    "rank": 905,
+    "id": "dirty",
+    "word": "Dirty",
+    "ru": "грязный, нечестный",
+    "ex1": "Put your dirty clothes in the laundry basket.",
+    "queries": [
+      "dirty laundry clothes wicker basket",
+      "pile laundry clothes basket home"
+    ],
+    "must": [
+      "laundry",
+      "basket",
+      "clothes"
+    ]
+  },
+  {
+    "rank": 906,
+    "id": "east",
+    "word": "East",
+    "ru": "восток; восточный; на восток",
+    "ex1": "The sun rises in the east every morning.",
+    "queries": [
+      "bright morning sunrise over hills",
+      "golden sun rising morning landscape"
+    ],
+    "must": [
+      "sunrise",
+      "morning",
+      "sun",
+      "hills"
+    ]
+  },
+  {
+    "rank": 907,
+    "id": "arrest",
+    "word": "Arrest",
+    "ru": "арестовывать; арест",
+    "ex1": "The police arrived quickly to arrest the thief.",
+    "queries": [
+      "police handcuffs arrest patrol car",
+      "police officers patrol car lights"
+    ],
+    "must": [
+      "police",
+      "handcuffs",
+      "patrol"
+    ]
+  },
+  {
+    "rank": 908,
+    "id": "suddenly",
+    "word": "Suddenly",
+    "ru": "вдруг, внезапно",
+    "ex1": "Suddenly, the lights went out across the whole building.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 909,
+    "id": "screen",
+    "word": "Screen",
+    "ru": "экран, монитор; защищать",
+    "ex1": "My phone screen cracked when I dropped it.",
+    "queries": [
+      "cracked smartphone screen broken glass",
+      "broken cracked phone screen table"
+    ],
+    "must": [
+      "cracked",
+      "phone",
+      "smartphone",
+      "broken"
+    ]
+  },
+  {
+    "rank": 910,
+    "id": "rid",
+    "word": "Rid",
+    "ru": "избавлять, освобождать",
+    "ex1": "I finally got rid of those old broken chairs.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 911,
+    "id": "knock",
+    "word": "Knock",
+    "ru": "стучать, сбивать; стук",
+    "ex1": "Please knock before entering the office.",
+    "queries": [
+      "hand knocking wooden office door",
+      "person knocking closed wooden door"
+    ],
+    "must": [
+      "door",
+      "wooden",
+      "hand",
+      "knock"
+    ]
+  },
+  {
+    "rank": 912,
+    "id": "due",
+    "word": "Due",
+    "ru": "должный, ожидаемый, по расписанию",
+    "ex1": "The library books are due back on Friday.",
+    "queries": [
+      "stack library books wooden desk",
+      "returning books library counter"
+    ],
+    "must": [
+      "books",
+      "library",
+      "stack"
+    ]
+  },
+  {
+    "rank": 913,
+    "id": "grow",
+    "word": "Grow",
+    "ru": "расти, выращивать, становиться",
+    "ex1": "Children grow so fast during their first few years.",
+    "queries": [
+      "parent measuring child height wall",
+      "happy young children playing garden"
+    ],
+    "must": [
+      "children",
+      "child",
+      "growing",
+      "kids"
+    ]
+  },
+  {
+    "rank": 914,
+    "id": "worst",
+    "word": "Worst",
+    "ru": "худший, самый плохой",
+    "ex1": "That was the worst storm we have seen in years.",
+    "queries": [
+      "dark thunder storm lightning heavy rain",
+      "dramatic thunderstorm clouds lightning rain"
+    ],
+    "must": [
+      "storm",
+      "lightning",
+      "thunder",
+      "clouds"
+    ]
+  },
+  {
+    "rank": 915,
+    "id": "several",
+    "word": "Several",
+    "ru": "несколько",
+    "ex1": "I called her several times, but she did not answer.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 916,
+    "id": "dollars",
+    "word": "Dollars",
+    "ru": "доллары",
+    "ex1": "This coffee costs four dollars and fifty cents.",
+    "queries": [
+      "coffee cup four dollar bills table",
+      "coffee mug american cash cafe"
+    ],
+    "must": [
+      "coffee",
+      "money",
+      "cash",
+      "cup"
+    ]
+  },
+  {
+    "rank": 917,
+    "id": "photo",
+    "word": "Photo",
+    "ru": "фотография, фото",
+    "ex1": "Let us take a group photo before we leave.",
+    "queries": [
+      "friends taking group photo camera",
+      "smiling friends posing group picture"
+    ],
+    "must": [
+      "friends",
+      "camera",
+      "group",
+      "smiling"
+    ]
+  },
+  {
+    "rank": 918,
+    "id": "size",
+    "word": "Size",
+    "ru": "размер, величина",
+    "ex1": "What size shirt do you usually wear?",
+    "queries": [
+      "folded cotton shirts rack clothing store",
+      "row colorful shirts hangers shop"
+    ],
+    "must": [
+      "shirts",
+      "shirt",
+      "clothing",
+      "hangers"
+    ]
+  },
+  {
+    "rank": 919,
+    "id": "simply",
+    "word": "Simply",
+    "ru": "просто, легко, всего лишь",
+    "ex1": "You simply press this button to start the machine.",
+    "queries": [
+      "finger pressing power button machine",
+      "hand pressing round start button"
+    ],
+    "must": [
+      "button",
+      "finger",
+      "hand"
+    ]
+  },
+  {
+    "rank": 920,
+    "id": "animal",
+    "word": "Animal",
+    "ru": "животное, зверь",
+    "ex1": "A lion is a powerful wild animal.",
+    "queries": [
+      "male lion savanna wild africa",
+      "wild lion resting golden grass"
+    ],
+    "must": [
+      "lion",
+      "wild",
+      "animal",
+      "savanna"
+    ]
+  },
+  {
+    "rank": 921,
+    "id": "pressure",
+    "word": "Pressure",
+    "ru": "давление, нажим, стресс",
+    "ex1": "Check the tire pressure before a long road trip.",
+    "queries": [
+      "checking car tire air pressure gauge",
+      "inflating car tire air hose"
+    ],
+    "must": [
+      "tire",
+      "wheel",
+      "car"
+    ]
+  },
+  {
+    "rank": 922,
+    "id": "center",
+    "word": "Center",
+    "ru": "центр, середина",
+    "ex1": "There is a big fountain in the center of the park.",
+    "queries": [
+      "water fountain green city park",
+      "stone fountain sunny public park"
+    ],
+    "must": [
+      "fountain",
+      "park",
+      "water"
+    ]
+  },
+  {
+    "rank": 923,
+    "id": "escape",
+    "word": "Escape",
+    "ru": "сбежать, спастись, избежать; побег",
+    "ex1": "The cat managed to escape through an open window.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 924,
+    "id": "narrator",
+    "word": "Narrator",
+    "ru": "рассказчик, диктор",
+    "ex1": "The narrator in the audiobook has a very calm voice.",
+    "queries": [
+      "voice actor speaking studio microphone headphones",
+      "recording studio condenser microphone headphones"
+    ],
+    "must": [
+      "microphone",
+      "headphones",
+      "studio"
+    ]
+  },
+  {
+    "rank": 925,
+    "id": "extra",
+    "word": "Extra",
+    "ru": "дополнительный, лишний",
+    "ex1": "I brought an extra jacket in case it gets cold.",
+    "queries": [
+      "two warm jackets hanging coat rack",
+      "packing extra jacket open suitcase"
+    ],
+    "must": [
+      "jacket",
+      "coat",
+      "clothes"
+    ]
+  },
+  {
+    "rank": 926,
+    "id": "everywhere",
+    "word": "Everywhere",
+    "ru": "везде, всюду",
+    "ex1": "I looked everywhere for my keys this morning.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 927,
+    "id": "moon",
+    "word": "Moon",
+    "ru": "луна",
+    "ex1": "There is a bright full moon in the sky tonight.",
+    "queries": [
+      "bright full moon dark night sky",
+      "glowing full moon night clouds"
+    ],
+    "must": [
+      "moon",
+      "full",
+      "night",
+      "sky"
+    ]
+  },
+  {
+    "rank": 928,
+    "id": "arms",
+    "word": "Arms",
+    "ru": "руки, оружие",
+    "ex1": "She held the sleeping baby gently in her arms.",
+    "queries": [
+      "mother holding sleeping baby gently arms",
+      "woman cradling sleeping infant arms"
+    ],
+    "must": [
+      "baby",
+      "mother",
+      "sleeping",
+      "infant"
+    ]
+  },
+  {
+    "rank": 929,
+    "id": "closed",
+    "word": "Closed",
+    "ru": "закрытый, сомкнутый",
+    "ex1": "The grocery store is closed on Thanksgiving Day.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 930,
+    "id": "although",
+    "word": "Although",
+    "ru": "хотя, несмотря на то что",
+    "ex1": "Although it was raining, we still went for a walk.",
+    "queries": [
+      "couple walking umbrellas rainy park",
+      "person walking umbrella rain street"
+    ],
+    "must": [
+      "umbrella",
+      "rain",
+      "walking"
+    ]
+  },
+  {
+    "rank": 931,
+    "id": "united",
+    "word": "United",
+    "ru": "объединённый, единый, сплочённый",
+    "ex1": "The United States has fifty different states.",
+    "queries": [
+      "american flag waving blue sky",
+      "capitol building washington flags"
+    ],
+    "must": [
+      "american",
+      "flag",
+      "states",
+      "usa"
+    ]
+  },
+  {
+    "rank": 932,
+    "id": "military",
+    "word": "Military",
+    "ru": "военный, армейский",
+    "ex1": "Her brother joined the military right after high school.",
+    "queries": [
+      "young soldier military uniform camouflage",
+      "military recruits uniform formation"
+    ],
+    "must": [
+      "soldier",
+      "military",
+      "uniform",
+      "army"
+    ]
+  },
+  {
+    "rank": 933,
+    "id": "market",
+    "word": "Market",
+    "ru": "рынок, базар; сбывать",
+    "ex1": "We buy fresh vegetables at the farmers market every Saturday.",
+    "queries": [
+      "outdoor farmers market fresh vegetables stalls",
+      "colorful produce stalls weekend farmers market"
+    ],
+    "must": [
+      "market",
+      "vegetables",
+      "produce",
+      "fresh"
+    ]
+  },
+  {
+    "rank": 934,
+    "id": "travel",
+    "word": "Travel",
+    "ru": "путешествовать, ездить; путешествие",
+    "ex1": "I love to travel to new countries every summer.",
+    "queries": [
+      "traveler backpack airport passport world",
+      "tourist looking scenic European town"
+    ],
+    "must": [
+      "travel",
+      "backpack",
+      "tourist",
+      "suitcase"
+    ]
+  },
+  {
+    "rank": 935,
+    "id": "nervous",
+    "word": "Nervous",
+    "ru": "нервный, взволнованный",
+    "ex1": "I always feel nervous before a big job interview.",
+    "queries": [
+      "nervous candidate waiting job interview lobby",
+      "anxious man suit waiting chair office"
+    ],
+    "must": [
+      "suit",
+      "waiting",
+      "office",
+      "man"
+    ]
+  },
+  {
+    "rank": 936,
+    "id": "project",
+    "word": "Project",
+    "ru": "проект, задание",
+    "ex1": "Our team finished the science project ahead of schedule.",
+    "queries": [
+      "team celebrating finished project office laptops",
+      "students working science project table"
+    ],
+    "must": [
+      "team",
+      "laptop",
+      "project",
+      "students"
+    ]
+  },
+  {
+    "rank": 937,
+    "id": "pop",
+    "word": "Pop",
+    "ru": "лопаться, хлопнуть, заскочить; поп-музыка, газировка",
+    "ex1": "The balloon will pop if you blow too much air into it.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 938,
+    "id": "decide",
+    "word": "Decide",
+    "ru": "решать, принимать решение",
+    "ex1": "I cannot decide between the pasta and the salmon.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 939,
+    "id": "mate",
+    "word": "Mate",
+    "ru": "приятель, напарник, партнёр, супруг(а)",
+    "ex1": "Birds often build a nest together with their mate.",
+    "queries": [
+      "two birds building nest tree branch",
+      "pair birds sitting nest twigs"
+    ],
+    "must": [
+      "birds",
+      "nest",
+      "bird",
+      "branch"
+    ]
+  },
+  {
+    "rank": 940,
+    "id": "van",
+    "word": "Van",
+    "ru": "фургон, микроавтобус",
+    "ex1": "We rented a moving van to haul our furniture.",
+    "queries": [
+      "white cargo moving van boxes house",
+      "loading furniture moving van street"
+    ],
+    "must": [
+      "van",
+      "delivery",
+      "truck",
+      "moving"
+    ]
+  },
+  {
+    "rank": 941,
+    "id": "necessary",
+    "word": "Necessary",
+    "ru": "необходимый, нужный",
+    "ex1": "Is it necessary to bring a passport for a domestic flight?",
+    "queries": [
+      "passport boarding pass airport terminal",
+      "traveler holding passport airport check"
+    ],
+    "must": [
+      "passport",
+      "airport",
+      "travel"
+    ]
+  },
+  {
+    "rank": 942,
+    "id": "waste",
+    "word": "Waste",
+    "ru": "тратить впустую; отходы, мусор",
+    "ex1": "Do not waste water while brushing your teeth.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 943,
+    "id": "bother",
+    "word": "Bother",
+    "ru": "беспокоить, мешать, утруждаться",
+    "ex1": "Sorry to bother you, do you have a pen I can borrow?",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 944,
+    "id": "view",
+    "word": "View",
+    "ru": "вид, пейзаж, мнение, взгляд",
+    "ex1": "Our hotel room had a wonderful view of the ocean.",
+    "queries": [
+      "hotel balcony ocean view sunny sea",
+      "bedroom window overlooking blue ocean"
+    ],
+    "must": [
+      "ocean",
+      "window",
+      "balcony",
+      "sea"
+    ]
+  },
+  {
+    "rank": 945,
+    "id": "student",
+    "word": "Student",
+    "ru": "студент, ученик",
+    "ex1": "Every student in the class passed the math exam.",
+    "queries": [
+      "smiling students classroom desks school",
+      "happy college student holding notebook"
+    ],
+    "must": [
+      "student",
+      "students",
+      "classroom",
+      "school"
+    ]
+  },
+  {
+    "rank": 946,
+    "id": "flowers",
+    "word": "Flowers",
+    "ru": "цветы",
+    "ex1": "He brought her a bouquet of fresh flowers.",
+    "queries": [
+      "man giving bouquet fresh flowers woman",
+      "colorful bouquet fresh flowers hands"
+    ],
+    "must": [
+      "flowers",
+      "bouquet",
+      "fresh"
+    ]
+  },
+  {
+    "rank": 947,
+    "id": "responsible",
+    "word": "Responsible",
+    "ru": "ответственный, виновный",
+    "ex1": "Who is responsible for locking the office at night?",
+    "queries": [
+      "locking office glass door key evening",
+      "hand turning key door lock night"
+    ],
+    "must": [
+      "key",
+      "lock",
+      "door"
+    ]
+  },
+  {
+    "rank": 948,
+    "id": "blame",
+    "word": "Blame",
+    "ru": "винить, обвинять; вина",
+    "ex1": "Do not blame me if we arrive late; you wanted to wait.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 949,
+    "id": "grunting",
+    "word": "Grunting",
+    "ru": "кряхтение, ворчание, хрюканье",
+    "ex1": "We heard loud grunting as he lifted the heavy sofa.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 950,
+    "id": "heaven",
+    "word": "Heaven",
+    "ru": "рай, небеса",
+    "ex1": "After a long hike, a hot shower felt like heaven.",
+    "queries": [
+      "warm steam shower bathroom glass",
+      "hot running water showerhead steam"
+    ],
+    "must": [
+      "shower",
+      "bathroom",
+      "water"
+    ]
+  },
+  {
+    "rank": 951,
+    "id": "excellent",
+    "word": "Excellent",
+    "ru": "отличный, превосходный",
+    "ex1": "The chef prepared an excellent dinner for our anniversary.",
+    "queries": [
+      "chef plating gourmet dinner restaurant kitchen",
+      "elegant romantic dinner dishes candles"
+    ],
+    "must": [
+      "chef",
+      "dinner",
+      "restaurant",
+      "food"
+    ]
+  },
+  {
+    "rank": 952,
+    "id": "training",
+    "word": "Training",
+    "ru": "обучение, тренировка, подготовка",
+    "ex1": "New employees receive two weeks of paid training.",
+    "queries": [
+      "mentor training new employee office computer",
+      "office workshop training laptops team"
+    ],
+    "must": [
+      "office",
+      "laptop",
+      "training",
+      "team"
+    ]
+  },
+  {
+    "rank": 953,
+    "id": "speed",
+    "word": "Speed",
+    "ru": "скорость, быстрота; спешить",
+    "ex1": "The speed limit on this highway is sixty-five miles per hour.",
+    "queries": [
+      "open highway cars driving desert road",
+      "car speedometer dashboard highway driving"
+    ],
+    "must": [
+      "highway",
+      "driving",
+      "road",
+      "speedometer"
+    ]
+  },
+  {
+    "rank": 954,
+    "id": "research",
+    "word": "Research",
+    "ru": "исследование, научная работа; исследовать",
+    "ex1": "She is doing medical research at a university lab.",
+    "queries": [
+      "female scientist microscope medical laboratory",
+      "researcher pipette lab coat laboratory"
+    ],
+    "must": [
+      "scientist",
+      "laboratory",
+      "microscope",
+      "research"
+    ]
+  },
+  {
+    "rank": 955,
+    "id": "upstairs",
+    "word": "Upstairs",
+    "ru": "наверх, наверху (по лестнице)",
+    "ex1": "My bedroom is upstairs at the end of the hall.",
+    "queries": [
+      "wooden home staircase leading upstairs hall",
+      "bright interior stairs second floor hallway"
+    ],
+    "must": [
+      "stairs",
+      "staircase",
+      "hallway",
+      "interior"
+    ]
+  },
+  {
+    "rank": 956,
+    "id": "natural",
+    "word": "Natural",
+    "ru": "природный, естественный, натуральный",
+    "ex1": "This juice is made from natural ingredients with no added sugar.",
+    "queries": [
+      "fresh orange juice fruits glass table",
+      "glass fresh squeezed juice oranges"
+    ],
+    "must": [
+      "juice",
+      "oranges",
+      "fruit",
+      "glass"
+    ]
+  },
+  {
+    "rank": 957,
+    "id": "science",
+    "word": "Science",
+    "ru": "наука",
+    "ex1": "Biology and chemistry were my favorite science classes.",
+    "queries": [
+      "chemistry flasks microscope biology lab",
+      "colorful test tubes glass flasks science"
+    ],
+    "must": [
+      "chemistry",
+      "laboratory",
+      "flask",
+      "science"
+    ]
+  },
+  {
+    "rank": 958,
+    "id": "opportunity",
+    "word": "Opportunity",
+    "ru": "возможность, удобный случай",
+    "ex1": "This internship is a great opportunity to learn new skills.",
+    "queries": [
+      "young intern smiling office team laptop",
+      "young professional handshake modern office"
+    ],
+    "must": [
+      "office",
+      "laptop",
+      "smiling",
+      "business"
+    ]
+  },
+  {
+    "rank": 959,
+    "id": "hall",
+    "word": "Hall",
+    "ru": "зал, холл, коридор",
+    "ex1": "Walk straight down the hall and turn left at the stairs.",
+    "queries": [
+      "long bright building hallway corridor stairs",
+      "modern interior corridor doors floor"
+    ],
+    "must": [
+      "hallway",
+      "corridor",
+      "interior"
+    ]
+  },
+  {
+    "rank": 960,
+    "id": "sergeant",
+    "word": "Sergeant",
+    "ru": "сержант",
+    "ex1": "The sergeant instructed the new recruits on morning drills.",
+    "queries": [
+      "drill sergeant military soldiers training field",
+      "army instructor speaking troops outdoors"
+    ],
+    "must": [
+      "military",
+      "soldiers",
+      "army",
+      "training"
+    ]
+  },
+  {
+    "rank": 961,
+    "id": "earlier",
+    "word": "Earlier",
+    "ru": "раньше, ранее",
+    "ex1": "As I mentioned earlier, the meeting starts at two.",
+    "queries": [
+      "business meeting conference room wall clock",
+      "colleagues talking office meeting table"
+    ],
+    "must": [
+      "meeting",
+      "office",
+      "conference",
+      "table"
+    ]
+  },
+  {
+    "rank": 962,
+    "id": "arrived",
+    "word": "Arrived",
+    "ru": "прибыл, приехал, наступил",
+    "ex1": "Our flight arrived at the airport right on time.",
+    "queries": [
+      "passenger airplane parked airport gate bridge",
+      "travelers walking airport arrivals terminal"
+    ],
+    "must": [
+      "airport",
+      "airplane",
+      "terminal"
+    ]
+  },
+  {
+    "rank": 963,
+    "id": "color",
+    "word": "Color",
+    "ru": "цвет, окраска; раскрашивать",
+    "ex1": "Blue has always been my favorite color.",
+    "queries": [
+      "bright blue paint brush palette canvas",
+      "blue sky ocean shades blue"
+    ],
+    "must": [
+      "blue",
+      "paint",
+      "color",
+      "brush"
+    ]
+  },
+  {
+    "rank": 964,
+    "id": "manager",
+    "word": "Manager",
+    "ru": "менеджер, руководитель, управляющий",
+    "ex1": "May I speak with the store manager, please?",
+    "queries": [
+      "friendly store manager apron retail shop",
+      "retail shop manager helping customer"
+    ],
+    "must": [
+      "shop",
+      "store",
+      "customer",
+      "retail"
+    ]
+  },
+  {
+    "rank": 965,
+    "id": "consider",
+    "word": "Consider",
+    "ru": "рассматривать, обдумывать, считать",
+    "ex1": "Please consider my application for the summer job.",
+    "queries": [
+      "hiring manager reading resume desk office",
+      "reviewing job application paper office"
+    ],
+    "must": [
+      "office",
+      "desk",
+      "paper",
+      "reading"
+    ]
+  },
+  {
+    "rank": 966,
+    "id": "smoke",
+    "word": "Smoke",
+    "ru": "дым; курить, дымить",
+    "ex1": "Thick black smoke rose from the campfire.",
+    "queries": [
+      "campfire smoke rising forest campsite",
+      "outdoor wood campfire smoke flames"
+    ],
+    "must": [
+      "campfire",
+      "smoke",
+      "fire",
+      "woods"
+    ]
+  },
+  {
+    "rank": 967,
+    "id": "plus",
+    "word": "Plus",
+    "ru": "плюс, а также; преимущество",
+    "ex1": "Two plus three equals five.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 968,
+    "id": "favor",
+    "word": "Favor",
+    "ru": "одолжение, услуга, благосклонность",
+    "ex1": "Could you do me a quick favor and water my plants?",
+    "queries": [
+      "watering potted houseplants green watering can",
+      "person watering indoor plants window"
+    ],
+    "must": [
+      "watering",
+      "plants",
+      "plant",
+      "pot"
+    ]
+  },
+  {
+    "rank": 969,
+    "id": "skin",
+    "word": "Skin",
+    "ru": "кожа, кожура",
+    "ex1": "Wear sunscreen to protect your skin from sunburn.",
+    "queries": [
+      "applying sunscreen lotion arm sunny beach",
+      "woman putting sunscreen shoulder beach"
+    ],
+    "must": [
+      "sunscreen",
+      "beach",
+      "sun",
+      "summer"
+    ]
+  },
+  {
+    "rank": 970,
+    "id": "practice",
+    "word": "Practice",
+    "ru": "практика, тренировка; практиковаться",
+    "ex1": "Soccer practice starts at four o'clock after school.",
+    "queries": [
+      "youth soccer players practicing green field",
+      "soccer practice cones balls grass field"
+    ],
+    "must": [
+      "soccer",
+      "field",
+      "football",
+      "grass"
+    ]
+  },
+  {
+    "rank": 971,
+    "id": "example",
+    "word": "Example",
+    "ru": "пример, образец",
+    "ex1": "Can you give me an example of how to use this word?",
+    "queries": [
+      "teacher pointing whiteboard lesson classroom",
+      "tutor explaining notebook student desk"
+    ],
+    "must": [
+      "teacher",
+      "classroom",
+      "board",
+      "student"
+    ]
+  },
+  {
+    "rank": 972,
+    "id": "awesome",
+    "word": "Awesome",
+    "ru": "потрясающий, крутой, великолепный",
+    "ex1": "The fireworks show over the lake was awesome!",
+    "queries": [
+      "colorful fireworks night sky reflection lake",
+      "bright fireworks display over water night"
+    ],
+    "must": [
+      "fireworks",
+      "night",
+      "lake",
+      "sky"
+    ]
+  },
+  {
+    "rank": 973,
+    "id": "smile",
+    "word": "Smile",
+    "ru": "улыбаться; улыбка",
+    "ex1": "Everybody smile for the camera!",
+    "queries": [
+      "group happy friends smiling camera outdoors",
+      "smiling family portrait sunny park"
+    ],
+    "must": [
+      "smiling",
+      "smile",
+      "happy",
+      "friends"
+    ]
+  },
+  {
+    "rank": 974,
+    "id": "advice",
+    "word": "Advice",
+    "ru": "совет, рекомендация",
+    "ex1": "My grandmother always gives great life advice.",
+    "queries": [
+      "grandmother talking granddaughter tea kitchen",
+      "wise elderly woman talking young woman"
+    ],
+    "must": [
+      "grandmother",
+      "elderly",
+      "talking",
+      "tea"
+    ]
+  },
+  {
+    "rank": 975,
+    "id": "guard",
+    "word": "Guard",
+    "ru": "охранник, стража; охранять",
+    "ex1": "The security guard checked our badges at the entrance.",
+    "queries": [
+      "security guard uniform building entrance",
+      "security officer checking badge lobby"
+    ],
+    "must": [
+      "security",
+      "guard",
+      "uniform"
+    ]
+  },
+  {
+    "rank": 976,
+    "id": "spot",
+    "word": "Spot",
+    "ru": "пятно, место; заметить",
+    "ex1": "We found a quiet picnic spot under a large oak tree.",
+    "queries": [
+      "picnic blanket basket shade oak tree",
+      "cozy picnic under big green tree"
+    ],
+    "must": [
+      "picnic",
+      "tree",
+      "park",
+      "blanket"
+    ]
+  },
+  {
+    "rank": 977,
+    "id": "surprised",
+    "word": "Surprised",
+    "ru": "удивлённый, поражённый",
+    "ex1": "I was surprised to see my old neighbor at the airport.",
+    "queries": [
+      "two friends hugging surprised airport terminal",
+      "happy surprised greeting airport luggage"
+    ],
+    "must": [
+      "airport",
+      "hugging",
+      "surprised",
+      "friends"
+    ]
+  },
+  {
+    "rank": 978,
+    "id": "battle",
+    "word": "Battle",
+    "ru": "битва, сражение, борьба",
+    "ex1": "History students learned about a famous battle from the Civil War.",
+    "queries": [
+      "historical battle cannon smoke field",
+      "knights soldiers battle swords shield"
+    ],
+    "must": [
+      "cannon",
+      "historical",
+      "battle",
+      "soldiers"
+    ]
+  },
+  {
+    "rank": 979,
+    "id": "innocent",
+    "word": "Innocent",
+    "ru": "невиновный, невинный, безобидный",
+    "ex1": "The jury decided that the accused man was innocent.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 980,
+    "id": "duty",
+    "word": "Duty",
+    "ru": "долг, обязанность, дежурство",
+    "ex1": "It is our duty to help neighbors during emergencies.",
+    "queries": [
+      "firefighters paramedics helping neighbors street",
+      "volunteers helping community boxes flood"
+    ],
+    "must": [
+      "firefighter",
+      "rescue",
+      "helping",
+      "emergency"
+    ]
+  },
+  {
+    "rank": 981,
+    "id": "fresh",
+    "word": "Fresh",
+    "ru": "свежий, новый, чистый",
+    "ex1": "Let us open the window to let some fresh air inside.",
+    "queries": [
+      "woman opening bedroom window morning sunlight",
+      "open window sunny green garden breeze"
+    ],
+    "must": [
+      "window",
+      "open",
+      "sunlight",
+      "morning"
+    ]
+  },
+  {
+    "rank": 982,
+    "id": "driver",
+    "word": "Driver",
+    "ru": "водитель, шофёр",
+    "ex1": "The bus driver greeted everyone with a friendly hello.",
+    "queries": [
+      "smiling bus driver steering wheel uniform",
+      "friendly driver behind bus wheel"
+    ],
+    "must": [
+      "driver",
+      "bus",
+      "steering"
+    ]
+  },
+  {
+    "rank": 983,
+    "id": "credit",
+    "word": "Credit",
+    "ru": "кредит, доверие, заслуга",
+    "ex1": "Do you accept credit cards or only cash here?",
+    "queries": [
+      "tapping credit card payment terminal counter",
+      "hand holding credit card payment machine"
+    ],
+    "must": [
+      "card",
+      "payment",
+      "credit"
+    ]
+  },
+  {
+    "rank": 984,
+    "id": "feelings",
+    "word": "Feelings",
+    "ru": "чувства, эмоции",
+    "ex1": "I did not mean to hurt your feelings with that joke.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 985,
+    "id": "enemy",
+    "word": "Enemy",
+    "ru": "враг, противник",
+    "ex1": "Stress and poor sleep can be the worst enemy of health.",
+    "queries": [
+      "stressed tired worker head hands desk",
+      "insomnia tired person awake bed night"
+    ],
+    "must": [
+      "stress",
+      "tired",
+      "desk",
+      "headache"
+    ]
+  },
+  {
+    "rank": 986,
+    "id": "detail",
+    "word": "Detail",
+    "ru": "деталь, подробность",
+    "ex1": "Pay close attention to every detail in the contract.",
+    "queries": [
+      "magnifying glass reading contract fine print",
+      "finger pointing lines legal contract pen"
+    ],
+    "must": [
+      "contract",
+      "pen",
+      "paper",
+      "document"
+    ]
+  },
+  {
+    "rank": 987,
+    "id": "among",
+    "word": "Among",
+    "ru": "среди, между",
+    "ex1": "She walked happily among the tall pine trees.",
+    "queries": [
+      "woman walking tall pine trees forest",
+      "person walking forest path tall pines"
+    ],
+    "must": [
+      "pine",
+      "trees",
+      "forest",
+      "walking"
+    ]
+  },
+  {
+    "rank": 988,
+    "id": "program",
+    "word": "Program",
+    "ru": "программа, передача; программировать",
+    "ex1": "This language program helps beginners learn fast.",
+    "queries": [
+      "learning language app laptop headphones desk",
+      "computer screen coding educational software"
+    ],
+    "must": [
+      "laptop",
+      "headphones",
+      "studying",
+      "computer"
+    ]
+  },
+  {
+    "rank": 989,
+    "id": "copy",
+    "word": "Copy",
+    "ru": "копировать, списывать; копия, экземпляр",
+    "ex1": "Could you make a copy of this receipt for my records?",
+    "queries": [
+      "office photocopier machine printing paper",
+      "person using office printer copier"
+    ],
+    "must": [
+      "printer",
+      "office",
+      "paper",
+      "copy"
+    ]
+  },
+  {
+    "rank": 990,
+    "id": "nine",
+    "word": "Nine",
+    "ru": "девять",
+    "ex1": "Most offices open at nine o'clock in the morning.",
+    "queries": [
+      "opening shop door morning nine clock",
+      "office workers arriving glass building morning"
+    ],
+    "must": [
+      "office",
+      "morning",
+      "building",
+      "clock"
+    ]
+  },
+  {
+    "rank": 991,
+    "id": "breakfast",
+    "word": "Breakfast",
+    "ru": "завтрак",
+    "ex1": "I usually eat oatmeal and fruit for breakfast.",
+    "queries": [
+      "oatmeal bowl fresh berries banana spoon",
+      "warm oatmeal fruit breakfast table"
+    ],
+    "must": [
+      "oatmeal",
+      "berries",
+      "breakfast",
+      "bowl"
+    ]
+  },
+  {
+    "rank": 992,
+    "id": "guilty",
+    "word": "Guilty",
+    "ru": "виновный, виноватый",
+    "ex1": "He felt guilty about forgetting his friend's birthday.",
+    "queries": [
+      "apologetic man holding birthday gift phone",
+      "regretful young man hand forehead home"
+    ],
+    "must": [
+      "sad",
+      "man",
+      "gift",
+      "apology"
+    ]
+  },
+  {
+    "rank": 993,
+    "id": "apart",
+    "word": "Apart",
+    "ru": "отдельно, врозь, на части",
+    "ex1": "Stand six feet apart while waiting in line.",
+    "queries": [],
+    "must": [],
+    "force_ai": true
+  },
+  {
+    "rank": 994,
+    "id": "career",
+    "word": "Career",
+    "ru": "карьера, профессия",
+    "ex1": "She started her teaching career right after college.",
+    "queries": [
+      "young female teacher smiling classroom chalkboard",
+      "happy young woman teacher desk school"
+    ],
+    "must": [
+      "teacher",
+      "classroom",
+      "woman",
+      "school"
+    ]
+  },
+  {
+    "rank": 995,
+    "id": "suit",
+    "word": "Suit",
+    "ru": "костюм; подходить, устраивать",
+    "ex1": "He wore a dark blue suit to the wedding.",
+    "queries": [
+      "groom man dark blue suit tie",
+      "handsome man wearing navy blue suit"
+    ],
+    "must": [
+      "suit",
+      "tie",
+      "man",
+      "blue"
+    ]
+  },
+  {
+    "rank": 996,
+    "id": "bell",
+    "word": "Bell",
+    "ru": "колокол, звонок, колокольчик",
+    "ex1": "Students rushed out when the final school bell rang.",
+    "queries": [
+      "brass school bell corridor students walking",
+      "classic metal bell hanging wall"
+    ],
+    "must": [
+      "bell",
+      "school",
+      "brass"
+    ]
+  },
+  {
+    "rank": 997,
+    "id": "spirit",
+    "word": "Spirit",
+    "ru": "дух, настроение, душа",
+    "ex1": "Everyone stayed in high spirits despite the rainy weather.",
+    "queries": [
+      "happy friends laughing under umbrellas rain",
+      "cheerful people smiling rainy street"
+    ],
+    "must": [
+      "umbrella",
+      "rain",
+      "happy",
+      "laughing"
+    ]
+  },
+  {
+    "rank": 998,
+    "id": "applause",
+    "word": "Applause",
+    "ru": "аплодисменты, рукоплескания",
+    "ex1": "The audience burst into loud applause at the end of the concert.",
+    "queries": [
+      "audience clapping hands concert hall",
+      "crowd applauding theater performance"
+    ],
+    "must": [
+      "applause",
+      "clapping",
+      "audience",
+      "hands"
+    ]
+  },
+  {
+    "rank": 999,
+    "id": "legs",
+    "word": "Legs",
+    "ru": "ноги, ножки (мебели)",
+    "ex1": "My legs felt tired after walking ten miles around the city.",
+    "queries": [
+      "walker tired legs sneakers city bench",
+      "legs sneakers resting stone steps city"
+    ],
+    "must": [
+      "legs",
+      "sneakers",
+      "shoes",
+      "walking"
+    ]
+  },
+  {
+    "rank": 1000,
+    "id": "flight",
+    "word": "Flight",
+    "ru": "полёт, рейс, бегство",
+    "ex1": "Our morning flight to Denver was delayed by thirty minutes.",
+    "queries": [
+      "airport departure board passengers waiting gate",
+      "passengers sitting airport gate airplane window"
+    ],
+    "must": [
+      "airport",
+      "airplane",
+      "gate",
+      "waiting"
+    ]
+  }
+]
